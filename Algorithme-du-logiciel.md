@@ -7,7 +7,7 @@
    #Batterie)
 
 #On crée une liste pour chaque note
-listeNote = [C, Db, D, Eb, E, F, Gb, G, Ab, A, B, C2b, C2, D2b, D2, E2, F2b, F2, G2b, G2]
+listeNote = [C, Db, D, Eb, E, F, Gb, G, Ab, A, Bb, B, C2, D2b, D2, E2b, E2, F2, G2b, G2]
 
 #on associe à chaque note une touche du clavier
 for loop in range (len(listeNote)) :
